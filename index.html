@@ -128,7 +128,10 @@
 <script>
   const video = document.getElementById('webcam');
   const statusDiv = document.getElementById('status');
-  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby_2Nd7RzWG65nlt6-nL2h4F3yFftYyIg8X8zT3_wkKf9Ruqb-FdPIz8f_m6A0kGPvMJA/exec';
+
+  // ضع رابط الـ Web App الجديد هنا بعد النشر
+  const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycby6gzKTO5DI6EJ45l5252FMeDkJGWhbGk7ypCwzTfWyoPxPrWimlDJsm7KesCn4Udao/exec';
+
   const MODEL_URL = 'https://cdn.jsdelivr.net/npm/@vladmandic/face-api/model';
 
   window.addEventListener('load', loadModels);
@@ -156,7 +159,7 @@
   }
 
   function enableButtons(enable) {
-    ['btnIn','btnOut','btnReg'].forEach(id => document.getElementById(id).disabled = !enable);
+    ['btnIn', 'btnOut', 'btnReg'].forEach(id => document.getElementById(id).disabled = !enable);
   }
 
   async function captureFace() {
